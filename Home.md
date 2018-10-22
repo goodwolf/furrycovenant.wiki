@@ -1,0 +1,1 @@
+The Furry Covenant was created out of necessity based on observations over time regarding animal abuse in the furry community. This is not limited to public news stories of degenerate behavior and charges of animal abuse but based on observations within the furry community.
